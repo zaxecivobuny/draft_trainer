@@ -1,22 +1,22 @@
 {
- "updated": "2026-11-23T21:28:26+00:00",
+ "updated": "2026-11-30T22:39:24+00:00",
  "sets": [
   {
    "code": "TRK",
    "name": "Star Trek",
    "start": "2026-11-10T15:00:00Z",
-   "fetched": "2026-11-23T21:28:26+00:00",
+   "fetched": "2026-11-30T22:39:24+00:00",
    "cards": 336,
-   "rated": 106,
+   "rated": 70,
    "live": true
   },
   {
    "code": "FRA",
    "name": "Reality Fracture",
    "start": "2026-09-29T15:00:00Z",
-   "fetched": "2026-11-23T21:28:26+00:00",
+   "fetched": "2026-11-30T22:39:24+00:00",
    "cards": 290,
-   "rated": 1,
+   "rated": 3,
    "live": true
   },
   {
@@ -26,7 +26,7 @@
    "fetched": "2026-11-23T21:28:26+00:00",
    "cards": 281,
    "rated": 3,
-   "live": true
+   "live": false
   },
   {
    "code": "LCI",
