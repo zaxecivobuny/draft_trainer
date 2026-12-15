@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-07T22:56:13+00:00",
+ "updated": "2026-12-15T06:43:18+00:00",
  "sets": [
   {
    "code": "TRK",
    "name": "Star Trek",
    "start": "2026-11-10T15:00:00Z",
-   "fetched": "2026-12-07T22:56:13+00:00",
+   "fetched": "2026-12-15T06:43:18+00:00",
    "cards": 336,
-   "rated": 89,
+   "rated": 34,
    "live": true
   },
   {
@@ -44,7 +44,7 @@
    "fetched": "2026-12-07T22:56:13+00:00",
    "cards": 275,
    "rated": 24,
-   "live": true
+   "live": false
   }
  ]
 }
