@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-15T06:43:18+00:00",
+ "updated": "2026-12-21T19:03:17+00:00",
  "sets": [
   {
    "code": "TRK",
    "name": "Star Trek",
    "start": "2026-11-10T15:00:00Z",
-   "fetched": "2026-12-15T06:43:18+00:00",
+   "fetched": "2026-12-21T19:03:17+00:00",
    "cards": 336,
-   "rated": 34,
+   "rated": 27,
    "live": true
   },
   {
@@ -45,6 +45,15 @@
    "cards": 275,
    "rated": 24,
    "live": false
+  },
+  {
+   "code": "DOM",
+   "name": "Dominaria",
+   "start": "2019-03-04T00:00:00Z",
+   "fetched": "2026-12-21T19:03:17+00:00",
+   "cards": 249,
+   "rated": 1,
+   "live": true
   }
  ]
 }
